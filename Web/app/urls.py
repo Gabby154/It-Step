@@ -1,0 +1,11 @@
+from django.urls import path
+from .views import main, article_main, article, article_uniq
+
+urlpatterns = [
+    path('',article_main),
+    path('2/', article_uniq),
+    path('<int:article_id>/',article),
+    path('<int:article_id>/<slug:name>',article),
+
+
+]
