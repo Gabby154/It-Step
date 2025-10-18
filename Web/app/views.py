@@ -11,6 +11,9 @@ def main(request: HttpRequest) -> HttpResponse:
         "seznam":seznam,
     })
 
+def second(request: HttpRequest) -> HttpResponse:
+    return render(request, 'pozdrav.html')
+
 def article_main(request: HttpRequest) -> HttpResponse:
     return HttpResponse("Tohle je hlavni article.")
 
@@ -22,3 +25,6 @@ def article(request: HttpRequest,article_id: int,name: str = '') -> HttpResponse
 
 def article_uniq(request):
     return HttpResponse("Tohle je unikatni clanek")
+
+def me(request: HttpRequest) -> HttpResponse:
+    return render(request, 'me.html')
