@@ -24,5 +24,6 @@ urlpatterns = [
     path('pozdrav/', second, name='pozdrav'),
     path('article/',include('app.urls')),
     path('me/', me, name='my info'),
+    path('quotes/', include('quotes.urls')),
 
 ]
